@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or software, please cite it using the metadata below."
+type: dataset
+title: "2026 US Winter Darkness Index: Winter Solstice Sunrise, Civil Dawn, Sunset, and Daylight Duration for the 100 Largest US Cities"
+version: "2026.1"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+url: "https://calibrate.day/studies/us-winter-darkness-index"
+repository-code: "https://github.com/SalmaanRauf/us-winter-darkness-index"
+authors:
+  - family-names: Bakri
+    given-names: Abud
+    name-suffix: "MD"
+    affiliation: "Calibrate (calibrate.day)"
+    website: "https://abudbakri.com"
+  - name: "Calibrate"
+    website: "https://calibrate.day"
+abstract: >-
+  Deterministic NOAA solar-position dataset covering Winter Solstice
+  (December 21, 2026) civil dawn (-6 deg), sunrise/sunset (-0.833 deg),
+  solar noon, daylight duration, and 7:00 AM pre-sunrise exposure across the
+  100 largest distinct US cities from GeoNames cities15000. Published under
+  CC BY 4.0 by Calibrate (https://calibrate.day, distinct from calibrate.health).
+keywords:
+  - circadian-rhythm
+  - winter-solstice
+  - noaa
+  - solar-calculations
+  - open-data
+  - sleep-science
+  - us-cities
+  - timezone-offset
+preferred-citation:
+  type: dataset
+  title: "2026 US Winter Darkness Index: Top 100 US Cities Ranked by Solstice Sunrise & Daylight"
+  authors:
+    - family-names: Bakri
+      given-names: Abud
+      name-suffix: "MD"
+    - name: "Calibrate"
+  year: 2026
+  url: "https://calibrate.day/studies/us-winter-darkness-index"
